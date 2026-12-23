@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """초2 핵심 어휘 60일 완성 · 복습 퀴즈 — 독립 웹페이지(GitHub Pages) 생성기.
 
-`vocab_book_g2/book_data.py`의 확정 데이터(DAY 60일 · 300개 항목/낱말 375개 ·
+`vocab_book_g2/book_data.py`의 확정 데이터(DAY 60일 · 300개 항목/본문 375개 + 비슷 배지 50개 ·
 비슷/반대 배지 · 초2 전용 3지선다(①②③) 2 + O/X 1 = 180문항)를 읽어
 `web_vocab_g2/web_src.html` 템플릿에 심고 `web_vocab_g2/index.html`로 내보낸다.
 """

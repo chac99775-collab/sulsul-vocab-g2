@@ -220,12 +220,12 @@ def main():
         ok("pair card", "부드럽다 ↔ 딱딱하다" in h and w31["m"] in h, h[:160])
         page.screenshot(path=os.path.join(SHOTS, "03_day31_pair_card_390.png"), full_page=True)
 
-        # ---- 2c. Day 16 태그 배지 카드 ----
+        # ---- 2c. Day 17 태그 배지 카드 ----
         go_home(page)
-        page.locator('.day-tile[data-day="16"]').click()
+        page.locator('.day-tile[data-day="17"]').click()
         page.wait_for_timeout(150)
-        w16 = DATA[15]["words"][0]
-        ok("day16 tag badge", w16["tag"][1] in page.inner_text(".wc-tagbd"), page.inner_text(".wc-tagbd"))
+        w17 = DATA[16]["words"][0]
+        ok("day17 tag badge", w17["tag"][1] in page.inner_text(".wc-tagbd"), page.inner_text(".wc-tagbd"))
 
         # ---- 3. Day 1 퀴즈: 1번 일부러 오답, 2·3번 정답 (3지선다 ①②③) ----
         go_home(page)
@@ -475,7 +475,7 @@ def main():
         page.wait_for_timeout(80)
         page.locator(f'.ox-btn[data-i="{1 - d32[2]["a"]}"]').click()   # 일부러 O/X 오답
         page.wait_for_timeout(120)
-        ok("d32 ox wrong fb", "오답" in page.inner_text("#fb") and "예쁘다 ↔ 밉다" in page.inner_text("#fb"),
+        ok("d32 ox wrong fb", "오답" in page.inner_text("#fb") and "예쁘다 ↔ 못생기다" in page.inner_text("#fb"),
            page.inner_text("#fb")[:200])
         page.locator('[data-act="quiz-next"]').click()
         page.wait_for_timeout(150)
